@@ -3,7 +3,7 @@
 Turns an old Android phone into a desk screen for your Windows PC: temperatures and load, music, volume,
 shortcut buttons, a soundboard, Discord calls, a calendar and a clock.
 
-**[Download PhoneDeskSetup.exe](https://github.com/mahiiscool/phone-desk-download/raw/main/0.11.0/PhoneDeskSetup.exe)**
+**[Download PhoneDeskSetup.exe](https://github.com/mahiiscool/phone-desk-download/raw/main/0.11.1/PhoneDeskSetup.exe)**
 
 1. Open it on your PC. Windows may say that it does not know the program. Then click More info and Run anyway.
 2. Install the phone app and scan the code in the PC window.
