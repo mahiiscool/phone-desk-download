@@ -4,7 +4,7 @@ Turns an Android phone or an iPhone into a desk screen for your Windows PC: temp
 shortcut buttons, a soundboard, Discord calls, a calendar and a clock.
 The loudness meter is only on Android.
 
-**[Download PhoneDeskSetup.exe](https://github.com/mahiiscool/phone-desk-download/raw/main/0.13.0/PhoneDeskSetup.exe)**
+**[Download PhoneDeskSetup.exe](https://github.com/mahiiscool/phone-desk-download/raw/main/0.13.1/PhoneDeskSetup.exe)**
 
 1. Open it on your PC. Windows may say that it does not know the program. Then click More info and Run anyway.
 2. On Android, install the phone app and scan the code in the PC window.
